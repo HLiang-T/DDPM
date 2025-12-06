@@ -1,0 +1,69 @@
+# ==================== 核心忽略规则 ====================
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+
+# ==================== 环境 ====================
+.venv/
+venv/
+.env
+*.env
+
+# ==================== 模型与数据 ====================
+# 模型文件
+models/
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.onnx
+
+# 数据文件
+data/raw/
+data/processed/
+data/external/
+*.csv
+*.parquet
+*.npz
+
+# ==================== 实验记录 ====================
+experiments/
+checkpoints/
+runs/
+mlruns/
+wandb/
+tensorboard/
+best_models/
+results/
+# ==================== Notebooks ====================
+.ipynb_checkpoints/
+*.ipynb
+
+# ==================== IDE ====================
+.vscode/
+.idea/
+*.code-workspace
+
+# ==================== 构建与依赖 ====================
+build/
+dist/
+*.egg-info/
+__pypackages__/
+
+# ==================== 日志与缓存 ====================
+logs/
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# ==================== 但保留重要结构 ====================
+!data/
+!data/README.md
+!models/
+!models/__init__.py
+!experiments/
+!experiments/README.md
